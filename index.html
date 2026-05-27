@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title id="page-title">عبد الصمد | مبرمج ومصمم ويب</title>
+    <!-- Favicon / Website Icon next to Title -->
+    <link rel="icon" type="image/png" href="abdou.png">
+    <!-- Google Fonts: Cairo (Arabic) & Outfit (English) -->
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800&family=Outfit:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header & Navigation -->
+    <header class="navbar">
+        <div class="container nav-container">
+            <div class="logo reveal delay-1" data-key="logo">عبد<span>الصمد</span></div>
+            <nav>
+                <ul class="nav-links">
+                    <li class="reveal delay-2"><a href="#hero" data-key="nav-home">الرئيسية</a></li>
+                    <li class="reveal delay-3"><a href="#about" data-key="nav-about">من أنا</a></li>
+                    <li class="reveal delay-4"><a href="#skills" data-key="nav-skills">مهاراتي</a></li>
+                    <li class="reveal delay-5"><a href="#journey" data-key="nav-journey">مسيرتي</a></li>
+                    <li class="reveal delay-6"><a href="#projects" data-key="nav-projects">مشاريعي</a></li>
+                    <li class="reveal delay-7"><a href="#contact" class="btn-primary-outline" data-key="nav-contact">تواصل معي</a></li>
+                </ul>
+            </nav>
+            <div class="nav-actions reveal delay-5">
+                <!-- Language Toggle Button (Inline SVG to prevent broken icons) -->
+                <button id="lang-toggle" class="lang-btn" aria-label="Switch Language" title="Switch Language">
+                    <svg class="icon-svg" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg>
+                    <span id="lang-text">EN</span>
+                </button>
+                <!-- Theme Toggle Button -->
+                <button id="theme-toggle" class="theme-btn" aria-label="Toggle Dark Mode">
+                    <svg id="theme-icon-svg" class="icon-svg" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+                </button>
+                <div class="mobile-menu-btn">
+                    <svg id="menu-icon-svg" class="icon-svg" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero active-section">
+        <div class="container hero-container">
+            <div class="hero-content">
+                <span class="badge reveal delay-1" data-key="hero-badge">مطور برمجيات وستريمر</span>
+                <h1 class="title reveal delay-2" data-key="hero-title">أهلاً بك، أنا <span class="highlight">عبد الصمد</span></h1>
+                <h2 class="subtitle reveal delay-3" data-key="hero-subtitle">المعروف بـ <span class="typing-text">الجنسية الجزائري</span></h2>
+                <p class="description reveal delay-4" data-key="hero-desc">
+                    أحد أفضل المبرمجين على الديسكورد، بدأت رحلتي في عالم البرمجة عام 2023 ومنذ ذلك الحين وأنا أطور من نفسي في كافة المجالات البرمجية والتصميمية لتقديم حلول إبداعية مبتكرة.
+                </p>
+                <div class="hero-btns reveal delay-5">
+                    <a href="#projects" class="btn-primary" data-key="hero-btn-projects">استكشف أعمالي <svg class="icon-svg" width="16" height="16" viewBox="0 0 24 24" stroke-width="2.5" stroke="currentColor" fill="none"><line x1="19" y1="12" x2="5" y2="12"></line><polyline points="12 19 5 12 12 5"></polyline></svg></a>
+                    <a href="#contact" class="btn-secondary" data-key="hero-btn-contact">لنتواصل</a>
+                </div>
+            </div>
+            <div class="hero-image reveal delay-6">
+                <div class="images-container">
+                    <img src="abdou.png" alt="عبد الصمد" class="floating-img main-img">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-title reveal delay-1">
+                <h2 data-key="about-title">من <span>أنا</span></h2>
+                <p data-key="about-subtitle">نبذة سريعة عني وعن شغفي</p>
+            </div>
+            <div class="about-grid">
+                <div class="about-card reveal delay-2">
+                    <svg class="icon-svg card-icon" width="32" height="32" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+                    <h3 data-key="about-card1-title">عبد الصمد (عبدو)</h3>
+                    <p data-key="about-card1-desc">عمري 19 سنة، جزائري. طموح وشغوف بتعلم كل ما هو جديد، وأسعى لبناء إمبراطورية برمجية تقدم حلولاً فريدة.</p>
+                </div>
+                <div class="about-card reveal delay-3">
+                    <svg class="icon-svg card-icon" width="32" height="32" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg>
+                    <h3 data-key="about-card2-title">مبرمج ديسكورد</h3>
+                    <p data-key="about-card2-desc">أعتبر من أفضل المبرمجين على منصة ديسكورد، متخصص في برمجة البوتات وإدارة السيرفرات باحترافية وأمان.</p>
+                </div>
+                <div class="about-card reveal delay-4">
+                    <svg class="icon-svg card-icon" width="32" height="32" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none"><path d="M12 22C17.52 22 22 17.52 22 12S17.52 2 12 2 2 6.48 2 12c0 2.21.79 4.23 2.1 5.8L3 21c-.41.41-.12 1.12.45 1.12h8.55z"></path><circle cx="7.5" cy="10.5" r="1.5" fill="currentColor"></circle><circle cx="11.5" cy="7.5" r="1.5" fill="currentColor"></circle><circle cx="16.5" cy="9.5" r="1.5" fill="currentColor"></circle></svg>
+                    <h3 data-key="about-card3-title">مصمم مبدع</h3>
+                    <p data-key="about-card3-desc">أهتم بتصميم الواجهات والمشاريع الإبداعية، مع التركيز القوي على توفير تجربة مستخدم جذابة ومريحة للعين.</p>
+                </div>
+                <div class="about-card reveal delay-5">
+                    <svg class="icon-svg card-icon" width="32" height="32" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none"><path d="M23 7l-7 5 7 5V7z"></path><rect x="1" y="5" width="15" height="14" rx="2" ry="2"></rect></svg>
+                    <h3 data-key="about-card4-title">ستريمر وصانع محتوى</h3>
+                    <p data-key="about-card4-desc">منذ عام 2024 بدأت رحلتي في صناعة المحتوى والبث المباشر لأشارك شغفي مع مجتمعي عبر مختلف المنصات.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <div class="section-title reveal delay-1">
+                <h2 data-key="skills-title">مهاراتي <span>وخبراتي</span></h2>
+                <p data-key="skills-subtitle">الأدوات واللغات التي أعتمد عليها</p>
+            </div>
+            <div class="skills-container">
+                <div class="skill-category reveal delay-2">
+                    <h3 data-key="skills-cat1"><svg class="icon-svg" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg> لغات وتقنيات</h3>
+                    <div class="skill-tags">
+                        <span class="reveal delay-3">JavaScript</span>
+                        <span class="reveal delay-4">Python</span>
+                        <span class="reveal delay-5">HTML & CSS</span>
+                        <span class="reveal delay-6">Node.js</span>
+                    </div>
+                </div>
+                <div class="skill-category reveal delay-3">
+                    <h3 data-key="skills-cat2"><svg class="icon-svg" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path></svg> أدوات وتخصصات</h3>
+                    <div class="skill-tags">
+                        <span class="reveal delay-4">Discord API</span>
+                        <span class="reveal delay-5">Bot Development</span>
+                        <span class="reveal delay-6">UI/UX Design</span>
+                        <span class="reveal delay-7" data-key="skill-tag-server">إدارة السيرفرات</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Journey / Timeline Section -->
+    <section id="journey" class="journey">
+        <div class="container">
+            <div class="section-title reveal delay-1">
+                <h2 data-key="journey-title">رحلتي <span>وإنجازاتي</span></h2>
+                <p data-key="journey-subtitle">تطور مستمر سنة بعد سنة</p>
+            </div>
+            
+            <div class="timeline">
+                <div class="timeline-item reveal delay-2">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content reveal delay-3">
+                        <h3 data-key="journey-item1-title">2023 - الانطلاقة</h3>
+                        <p data-key="journey-item1-desc">دخول عالم البرمجة واكتشاف الشغف بكتابة الأكواد، بداية رحلة التعلم والتطور المستمر في شتى المجالات.</p>
+                    </div>
+                </div>
+                <div class="timeline-item reveal delay-4">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content reveal delay-5">
+                        <h3 data-key="journey-item2-title">2024 - صناعة المحتوى</h3>
+                        <p data-key="journey-item2-desc">دخول عالم البثوث المباشرة (ستريمر)، والتوسع والانتشار باسم "عبدو" عبر منصات إنستا، ديسكورد، فيسبوك ويوتيوب.</p>
+                    </div>
+                </div>
+                <div class="timeline-item reveal delay-6">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content reveal delay-7">
+                        <h3 data-key="journey-item3-title">2025 - القيادة والإدارة</h3>
+                        <p data-key="journey-item3-desc">أصبحت مسؤولاً عن ديسكورد "صنايعي" ومسؤولاً عن "جناح ستديو"، محققاً مكانة مرموقة كأحد أفضل المبرمجين في الساحة.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <div class="section-title reveal delay-1">
+                <h2 data-key="projects-title">أبرز <span>مشاريعي</span></h2>
+                <p data-key="projects-subtitle">أعمالي في البرمجة والتصميم</p>
+            </div>
+
+            <div class="projects-grid">
+                <div class="project-card reveal delay-2" data-img="proj1_bot_system.png">
+                    <div class="project-icon">
+                        <svg class="icon-svg" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"></path></svg>
+                    </div>
+                    <h3 data-key="proj1-title">بوت سيستم</h3>
+                    <span class="project-category" data-key="proj-cat-discord">برمجة ديسكورد</span>
+                    <p data-key="proj1-desc">نظام متكامل لإدارة سيرفرات الديسكورد، يحتوي على العديد من الميزات لتسهيل إدارة وحماية المجتمع.</p>
+                </div>
+                <div class="project-card reveal delay-3" data-img="proj1_bot_system.png" style="cursor:pointer;">
+                    <div class="project-icon">
+                        <svg class="icon-svg" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none"><path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"></path><line x1="7" y1="7" x2="7.01" y2="7"></line></svg>
+                    </div>
+                    <h3 data-key="proj2-title">بوت تكت</h3>
+                    <span class="project-category" data-key="proj-cat-discord">برمجة ديسكورد</span>
+                    <p data-key="proj2-desc">بوت متطور لإدارة التذاكر والدعم الفني داخل السيرفرات بكفاءة وسرعة عالية وبأدوات متقدمة.</p>
+                </div>
+                <div class="project-card reveal delay-4" data-img="proj1_bot_system.png" style="cursor:pointer;">
+                    <div class="project-icon">
+                        <svg class="icon-svg" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+                    </div>
+                    <h3 data-key="proj3-title">بوت الأدمن</h3>
+                    <span class="project-category" data-key="proj-cat-discord">برمجة ديسكورد</span>
+                    <p data-key="proj3-desc">بوت مخصص للحماية القوية وإدارة الصلاحيات والرقابة على السيرفرات بشكل دقيق وتلقائي.</p>
+                </div>
+                <div class="project-card reveal delay-5" data-img="proj1_bot_system.png" style="cursor:pointer;">
+                    <div class="project-icon">
+                        <svg class="icon-svg" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none"><path d="M12 22C17.52 22 22 17.52 22 12S17.52 2 12 2 2 6.48 2 12c0 2.21.79 4.23 2.1 5.8L3 21c-.41.41-.12 1.12.45 1.12h8.55z"></path></svg>
+                    </div>
+                    <h3 data-key="proj4-title">جنة ستديو</h3>
+                    <span class="project-category" data-key="proj-cat-design">تصميم</span>
+                    <p data-key="proj4-desc">المشاركة في تصميم وتأسيس "جنة ستديو"، لتقديم أفضل الخدمات الإبداعية والتصاميم المميزة.</p>
+                </div>
+                <div class="project-card reveal delay-6" data-img="proj1_bot_system.png" style="cursor:pointer;">
+                    <div class="project-icon">
+                        <svg class="icon-svg" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"></path></svg>
+                    </div>
+                    <h3 data-key="proj5-title">توب فايت</h3>
+                    <span class="project-category" data-key="proj-cat-design">تصميم وإدارة</span>
+                    <p data-key="proj5-desc">مشروع متميز قمت بتصميمه، يبرز مهاراتي في إنتاج أعمال بصرية رائعة وتجارب مستخدم مميزة.</p>
+                </div>
+                <div class="project-card reveal delay-7" data-img="proj1_bot_system.png" style="cursor:pointer;">
+                    <div class="project-icon">
+                        <svg class="icon-svg" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none"><rect x="2" y="6" width="20" height="12" rx="3"></rect><path d="M6 12h4M8 10v4M15 11v.01M18 13v.01"></path></svg>
+                    </div>
+                    <h3 data-key="proj6-title">صنايعي</h3>
+                    <span class="project-category" data-key="proj-cat-admin">إدارة</span>
+                    <p data-key="proj6-desc">العمل كمسؤول ومبرمج لسيرفر "صنايعي" للارتقاء بمستوى السيرفر والمجتمع بشكل كامل.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="contact-card reveal delay-1">
+                <h2 class="reveal delay-2" data-key="contact-title">لنبقى على <span>تواصل</span></h2>
+                <p class="reveal delay-3" data-key="contact-subtitle">سواء كان لديك مشروع برمجي، استفسار حول التصميم، أو ترغب في متابعة بثوثي، يسعدني تواصلك معي.</p>
+                
+                <div class="social-links reveal delay-4">
+                    <a href="https://www.instagram.com/v.abdou_/" target="_blank" class="social-btn instagram" title="Instagram: v.abdou_">
+                        <svg class="icon-svg" width="20" height="20" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+                        <span data-key="social-ig">انستغرام</span>
+                    </a>
+                    <a href="https://discord.com/users/v.abdou_" target="_blank" class="social-btn discord" title="Discord: v.abdou_">
+                        <svg class="icon-svg" width="20" height="20" viewBox="0 0 127.14 96.36" fill="currentColor"><path d="M107.7,8.07A105.15,105.15,0,0,0,77.26,0a77.19,77.19,0,0,0-3.3,6.83A96.67,96.67,0,0,0,53.22,6.83,77.19,77.19,0,0,0,49.88,0,105.15,105.15,0,0,0,19.44,8.07C3.66,31.58-1.86,54.65,1,77.53A105.73,105.73,0,0,0,32,96.36a77.7,77.7,0,0,0,6.63-10.85,68.43,68.43,0,0,1-10.5-5c.87-.64,1.71-1.32,2.51-2a75.46,75.46,0,0,0,72.93,0c.8.71,1.64,1.39,2.51,2a68.4,68.4,0,0,1-10.5,5,77.89,77.89,0,0,0,6.63,10.85,105.73,105.73,0,0,0,31.53-18.83C129.56,48.24,123.63,25.43,107.7,8.07ZM42.45,65.69C36.18,65.69,31,60,31,53S36.18,40.36,42.45,40.36,53.88,46,53.88,53,48.72,65.69,42.45,65.69Zm42.24,0C78.41,65.69,73.24,60,73.24,53S78.41,40.36,84.69,40.36,96.12,46,96.12,53,91,65.69,84.69,65.69Z"/></svg>
+                        <span data-key="social-dc">ديسكورد</span>
+                    </a>
+                    <a href="https://www.facebook.com/v.abdou_" target="_blank" class="social-btn facebook" title="Facebook: v.abdou_">
+                        <svg class="icon-svg" width="20" height="20" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
+                        <span data-key="social-fb">فيسبوك</span>
+                    </a>
+                    <a href="https://www.youtube.com/@v.abdou_" target="_blank" class="social-btn youtube" title="YouTube: @v.abdou_">
+                        <svg class="icon-svg" width="20" height="20" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg>
+                        <span data-key="social-yt">يوتيوب</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Image Modal -->
+    <div id="image-modal" class="modal">
+        <span class="close">&times;</span>
+        <img src="" alt="Project Image" />
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p data-key="footer-text">جميع الحقوق محفوظة &copy; 2026 <strong>عبد الصمد (عبدو)</strong> مبرمج صنايعي.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
